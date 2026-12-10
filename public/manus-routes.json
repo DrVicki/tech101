@@ -1,0 +1,11 @@
+{
+  "routes": [
+    { "path": "/", "title": "TECH101 Level Up" },
+    { "path": "/boot", "title": "Boot Camp" },
+    { "path": "/map", "title": "Course Map" },
+    { "path": "/decode", "title": "Assignment Decoder" },
+    { "path": "/toolkit", "title": "Toolkit" },
+    { "path": "/awards", "title": "Awards & Certificate" },
+    { "path": "/course", "title": "Course Intel" }
+  ]
+}
