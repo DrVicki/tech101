@@ -2,6 +2,8 @@
 
 **Live site:** [tech101levelup.org](https://tech101levelup.org/)
 
+[![TECH101 Level Up homepage preview](docs/images/tech101-levelup-preview.png)](https://tech101levelup.org/)
+
 An interactive, gamified course companion for **TECH101: Technology Fundamentals**, a first-year university course aligned with the CompTIA Tech+ certification.
 
 TECH101 Level Up turns course orientation into a five-quest arcade boot camp, then gives students a persistent command center for exploring the eight course modules, decoding assignments, planning the weekly workflow, estimating grades, earning badges, and unlocking a printable certificate.
@@ -85,6 +87,7 @@ The development server runs at [http://localhost:3000](http://localhost:3000).
 │   ├── App.tsx                 # Route definitions and application shell
 │   └── main.tsx                # React entry point
 ├── docs/
+│   ├── images/                  # README and documentation preview images
 │   └── gamified-course-arcade-workflow.md
 ├── app.config.ts               # Platform metadata and logo URL
 ├── index.html
